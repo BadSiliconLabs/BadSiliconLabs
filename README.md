@@ -33,7 +33,6 @@ open beta, free for non-commercial use. If it's useful to you, a star helps othe
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/BadSiliconLabs/forensica"><img src="https://raw.githubusercontent.com/BadSiliconLabs/forensica/main/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="" width="64" align="left"></a>
       <b><a href="https://github.com/BadSiliconLabs/forensica">Forensica</a></b><br>
       Offline, privacy-first photo forensics for Linux and Android: metadata, compression history, cloned regions
       and sensor fingerprints, each with a confidence and its limits. Rust and Flutter, AGPL-3.0.
