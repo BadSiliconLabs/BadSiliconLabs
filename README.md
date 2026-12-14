@@ -28,23 +28,11 @@ analyzer, a debugger, and an MCP server for AI agents. Then it flashes the same 
 [Download for Linux or Windows](https://github.com/BadSiliconLabs/espSim/releases/latest) ·
 open beta, free for non-commercial use. If it's useful to you, a star helps others find it.
 
-## Projects
+## Also from us: Forensica
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/BadSiliconLabs/forensica">Forensica</a></b><br>
-      Offline, privacy-first photo forensics for Linux and Android: metadata, compression history, cloned regions
-      and sensor fingerprints, each with a confidence and its limits. Rust and Flutter, AGPL-3.0.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BadSiliconLabs/rwm-racing-proto"><img src="https://raw.githubusercontent.com/BadSiliconLabs/rwm-racing-proto/main/screenshots/slice/05_magredi_monolith.png" alt="Orsetto: a monolith on the magredi" width="100%"></a><br>
-      <b><a href="https://github.com/BadSiliconLabs/rwm-racing-proto">Orsetto</a></b><br>
-      A hide-and-seek driving game for desktop and Android, set in an eerie, scaled-down Friuli: hunters bump the
-      hiders to catch them, over the same Wi-Fi. Godot 4.5, a prototype.
-    </td>
-  </tr>
-</table>
+**[Forensica](https://github.com/BadSiliconLabs/forensica)**: offline, privacy-first photo forensics for Linux and
+Android. It reports metadata inconsistencies, compression history, cloned regions and sensor fingerprints, each with
+a confidence and its known limits, and never modifies the original. Rust and Flutter, AGPL-3.0.
 
 ## What we make
 
